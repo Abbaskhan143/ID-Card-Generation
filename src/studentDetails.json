@@ -1,0 +1,13 @@
+[
+    {
+        "name": "Patan Abbas Khan",
+        "rollnumber": "1234678",
+        "department":"Computer Science Engineering",
+        "course":"B-Tech",
+        "id":"1",
+        "address":"1-00, Main Road, Pungunur Bypass Road, Madanapalle - 517325",
+        "collegeName": "Aditya College of Engineering Madanapalle",
+        "CollegeType":"(An Autonomous Institution)",
+        "studentPhoto":"./src/images/Student_photo.jpg"
+    }
+]
